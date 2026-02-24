@@ -1,0 +1,11 @@
+{
+    "domain": "vbox_websrv",
+    "name": "VirtualBox Web Service",
+    "documentation": "https://github.com/dlupsa/ha-vbox-websrv",
+    "dependencies": [],
+    "config_flow": true,
+    "codeowners": [],
+    "requirements": [],
+    "version": "1.0.0",
+    "iot_class": "local_polling"
+}

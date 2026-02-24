@@ -1,0 +1,26 @@
+{
+    "config": {
+        "step": {
+            "user": {
+                "title": "Connect to VirtualBox Web Service",
+                "description": "Enter the connection details for your VirtualBox Web Service.",
+                "data": {
+                    "name": "Integration Name",
+                    "host": "Host IP Address",
+                    "vm_name": "Virtual Machine Name (Exact)",
+                    "port": "Port",
+                    "username": "Username (Optional)",
+                    "password": "Password (Optional)"
+                }
+            }
+        },
+        "error": {
+            "cannot_connect": "Failed to connect",
+            "invalid_auth": "Invalid authentication",
+            "unknown": "Unexpected error"
+        },
+        "abort": {
+            "already_configured": "Device is already configured"
+        }
+    }
+}
